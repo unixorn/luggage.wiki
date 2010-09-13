@@ -10,6 +10,10 @@ How it works
 You create a Makefile describing where you want each file in the package to end up on the target machines. luggage.make includes rules that will generate a package root with appropriate permissions, copy the files into place, create a package version-stamped with the date, then wrap the package in a disk image file.
 So how do I use it?
 
+h2. Getting started
+
+Check out the luggage from git. cd into the directory and do @make bootstrap_files@ which will copy luggage.make and prototype.plist into /usr/local/share/luggage where luggage expects to find them. Now you're ready to create your first package.
+
 h2. Requirements for all Makefiles
 
 Every package makefile must include luggage.make, specify a title for the package, a base reversed domain for creating the package id, and the payload listing which files we want installed by the package. Include luggage.make before your variable declarations so your declarations override the internal ones in luggage.make. Please note that TITLE must not include spaces - it's going to be used as part of the package id. Also remember to include luggage.make before any of your definitions so your definitions override the defaults.
