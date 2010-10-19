@@ -25,7 +25,7 @@ PAYLOAD=
 
 h2. Creating a package for a GUI Application
 
-For our first example, we're going to repackage a GUI application that didn't come with a PKG installer. First, tar up the application (making sure to use Apple's tar so resource forks don't get mangled) with @/usr/bin/tar cvjf Foo.app.tar Foo.app@, compress the tarball with bzip2, then update PAYLOAD with
+For our first example, we're going to repackage a GUI application that didn't come with a PKG installer. First, make a bzip2 compressed tar of the application (making sure to use Apple's tar so resource forks don't get mangled) with @/usr/bin/tar cvjf Foo.app.tar.bz2 Foo.app@, then update PAYLOAD with
 
 @PAYLOAD=unbz2-applications-foo.app@
 
