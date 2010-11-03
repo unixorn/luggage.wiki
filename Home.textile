@@ -62,7 +62,7 @@ h2. Make targets
 
 * make dmg - create a package, then wrap it in a dmg. Result will be in the current directory.
 * make pkg - create a package and copy it into the current directory
-* make pkgls - create a package, then list the contents so you can confirm it's generating a package with a payload that matches what you're expecting.
+* make pkgls - create a package, then list the contents so you can confirm it's generating a package with a payload that matches what you're expecting. This does not leave a copy in your current directory.
 
 h2. Customizing your packages
 
