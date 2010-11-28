@@ -99,3 +99,13 @@ h2. FAQ
 h3. My makefile looks ok, but I get an error about a missing separator
 
 You've probably indented your rules with spaces rather than a tab. Make requires the indentation be with tabs.
+
+h3. I just want to wrap an app, is there an easier way?
+
+app2luggage.rb to the rescue.
+# Install the gui app into /Applications
+# make a new directory, cd into it
+# sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --create-tarball > Makefile
+# sudo make dmg
+
+and you're done.
