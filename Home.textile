@@ -104,8 +104,6 @@ h3. I just want to wrap an app, is there an easier way?
 
 app2luggage.rb to the rescue.
 # Install the gui app into /Applications
-# make a new directory, cd into it
-# sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --create-tarball > Makefile
-# sudo make dmg
+# sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --create-tarball
 
-and you're done.
+app2luggage.rb will create a new subdirectory, tar up the application for you, create a Makefile, then make the dmg.
