@@ -107,3 +107,7 @@ app2luggage.rb to the rescue.
 # sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --create-tarball
 
 app2luggage.rb will create a new subdirectory, tar up the application for you, create a Makefile, then make the dmg. If you don't already have trollop installed, you'll need to *sudo gem install trollop* first.
+
+h3. I have other questions, who do I talk to?
+
+Join the luggage's google group [[http://groups.google.com/group/the-luggage]]
