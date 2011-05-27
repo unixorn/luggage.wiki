@@ -49,6 +49,7 @@ h2. Available PAYLOAD additions
 |pack-Library-Preferences-foo | root:admin | 644 | /Library/Preferences/foo |
 |pack-ppd-foo|root:admin | 644 | /Library/Printers/PPDs/Contents/Resources/foo |
 |pack-user-template-plist-foo | root:wheel | 644 | /System/Library/User\ Template/English.lproj/Library/Preferences/foo |
+|pack-var-root-Library-Preferences-foo | root:wheel | 600 | /var/root/Library/Preferences/foo |
 |unbz2-applications-foo | root:admin | based on tarball contents | /Applications/Foo |
 |ungz-applications-foo | root:admin	 based on tarball contents | /Applications/Foo |
 |unbz2-utilities-foo | root:admin | based on tarball contents | /Applications/Utilities/Foo |
