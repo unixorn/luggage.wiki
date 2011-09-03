@@ -59,6 +59,10 @@ h3. Adding preflight/postflight/postinstall/postupdate scripts
 
 Name the script preflight, postflight, postinstall, or postupdate, then add pack-script-XX to PAYLOAD and it will automatically be added to the final package.
 
+h3. Adding a file to the top level of a DMG
+
+Adding bundle-foo.txt will add foo.txt to the top level of the dmg output when doing a make dmg. This will not affect the output of make pkg or make pkgls.
+
 h2. Make targets
 
 * make dmg - create a package, then wrap it in a dmg. Result will be in the current directory.
