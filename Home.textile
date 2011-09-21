@@ -108,11 +108,20 @@ You've probably indented your rules with spaces rather than a tab. Make requires
 
 h3. I just want to wrap an app, is there an easier way?
 
-app2luggage.rb to the rescue.
-# Install the gui app into /Applications
-# sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --create-tarball
+app2luggage.rb to the rescue! It takes care of the tedium of wrapping up a self-contained application -- the kinds that typically rely on drag and drop for installation -- in an installer package. It does the archiving, permissions-handling, escaping-spaces-in-application-names, Makefile creation, and packaging so that you don’t have to! 
 
-app2luggage.rb will create a new subdirectory, tar up the application for you, create a Makefile, then make the dmg. If you don't already have trollop installed, you'll need to *sudo gem install trollop* first.
+# [First time only] Make sure The Luggage is installed
+# [First time only] Run @sudo gem install trollop@ to install trollop, a Ruby gem, first if you don’t already have it installed; app2luggage is written in Ruby and requires this addition to function
+# Install the GUI app you intend to package into /Applications
+# Run @sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example@
+
+app2luggage.rb will create a new subdirectory, tar up the application for you, create a Makefile, then make a disk image (dmg) with an installer package (pkg) inside. The disk image output is the default.
+
+If you would rather output an installer package (pkg) instead -- for use with client management systems like Apple Remote Desktop, Munki, or others -- and simply don’t need a disk image, turn _on_ pkg output and turn _off_ dmg output with:
+
+@sudo app2luggage.rb --application /Applications/Some\ Annoying\ App.app --package-id some_annoying_app --reverse-domain com.example --make-pkg --make-dmg@
+
+If you have problems with app2luggage, you can post to The Luggage Google Group (see below). It is helpful to have the script’s debug output available. To get that, add @--debug 10@ to your app2luggage.rb command. The friendly people on that list will probably ask for it.
 
 h3. I have other questions, who do I talk to?
 
