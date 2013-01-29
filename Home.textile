@@ -102,6 +102,10 @@ By default, luggage.make sets the version number to YYYYMMDD. If you prefer to s
 
 h2. FAQ
 
+h3. How do I install The Luggage?
+
+Allister Banks put together this video on setting up the tool [[http://vimeo.com/45723158]]
+
 h3. My makefile looks ok, but I get an error about a missing separator
 
 You've probably indented your rules with spaces rather than a tab. Make requires the indentation be with tabs.
