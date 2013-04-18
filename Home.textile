@@ -55,9 +55,25 @@ h2. Available PAYLOAD additions
 |unbz2-utilities-foo | root:admin | based on tarball contents | /Applications/Utilities/Foo |
 |ungz-utilities-foo | root:admin | based on tarball contents | /Applications/Utilities/Foo |
 
-h3. Adding preflight/postflight/postinstall/postupdate scripts
+h3. Adding pre/postinstall scripts
 
-Name the script preflight, postflight, postinstall, or postupdate, then add pack-script-XX to PAYLOAD and it will automatically be added to the final package.
+Create a script in the same directory as your Makefile, then add pack-script-XX to PAYLOAD and it will automatically be added to the final package. Note that the script must be named appropriately depending on whether PackageMaker or pkgbuild is being used. pkgbuild can be enabled by setting USE_PKGBUILD=1 in either a luggage.local file or at the command line invocation of make (USE_PKGBUILD will not take effect when added directly to a Makefile).
+
+PackageMaker's bundle-style packages support the following:
+
+* preflight
+* preinstall
+* preupgrade
+* postflight
+* postinstall
+* postupdate
+* InstallationCheck
+* VolumeCheck
+
+But flat packages support only:
+
+* preinstall
+* postinstall
 
 h3. Adding a file to the top level of a DMG
 
