@@ -57,7 +57,7 @@ h2. Available PAYLOAD additions
 
 h3. Adding pre/postinstall scripts
 
-Create a script in the same directory as your Makefile, then add pack-script-XX to PAYLOAD and it will automatically be added to the final package. Note that the script must be named appropriately depending on whether PackageMaker or pkgbuild is being used. pkgbuild can be enabled by setting USE_PKGBUILD=1 in either a luggage.local file or at the command line invocation of make (USE_PKGBUILD will not take effect when added directly to a Makefile).
+Create a script in the same directory as your Makefile, then add pack-script-XX to PAYLOAD and it will automatically be added to the final package. Note that the script must be named appropriately depending on whether PackageMaker or pkgbuild is being used. pkgbuild can be enabled by setting USE_PKGBUILD=1 in either a luggage.local file or at the command line invocation of make, or added to a Makefile _before_ the line that includes luggage.make. It will not have the desired effect if added after the include.
 
 PackageMaker's bundle-style packages support the following:
 
