@@ -146,3 +146,7 @@ If you have problems with app2luggage, you can post to The Luggage Google Group 
 h3. I have other questions, who do I talk to?
 
 Join the luggage's google group [[http://groups.google.com/group/the-luggage]]
+
+h2. Other tutorials:
+
+Graham Gilbert wrote a couple of good posts on using the luggage at [[http://grahamgilbert.com/blog/2013/08/09/the-luggage-an-introduction/]] and extending it with a luggage.local file at [[http://grahamgilbert.com/blog/2013/08/19/the-luggage-further-automation/]]
