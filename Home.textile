@@ -81,12 +81,11 @@ Adding bundle-foo.txt will add foo.txt to the top level of the dmg output when d
 
 h2. Make targets
 
-* make dmg - create a package, then wrap it in a dmg. Result will be in the current directory.
-* make zip - create a package, then wrap it in a zip. Result will be in the current directory.
-* make pkg - create a package and copy it into the current directory
-* make pkgls - create a package, then list the contents so you can confirm it's generating a package with a payload that matches what you're expecting. This does not leave a copy in your current directory.
-
-h2. Customizing your packages
+* @make dmg@ - create a package, then wrap it in a dmg. Result will be in the current directory.
+* @make zip@ - create a package, then wrap it in a zip. Result will be in the current directory.
+* @make pkg@ - create a package and copy it into the current directory
+* @make pkgls@ - create a package, then list the contents so you can confirm it's generating a package with a payload that matches what you're expecting. This does not leave a copy in your current directory.
+* @make pkg-dist@ - create a package, then use productbuild to build a flat distribution bundle package. This is useful for "createOSXinstallPkg":https://github.com/munki/createOSXinstallPkg#further-note-on-additional-packages-and-yosemite on Yosemite and higher. Also useful for System Image Utility as they both need the flat distribution style packages for the install runtime.
 
 h3. How do I add a file to my package that is installed somewhere luggage.make doesn't cover?
 
