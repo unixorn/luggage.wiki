@@ -119,6 +119,17 @@ h2. FAQ
 
 h3. How do I install The Luggage?
 
+Clone this repo:
+
+@git clone https://github.com/unixorn/luggage; cd luggage@
+
+Run the install command:
+
+@make bootstrap_files@
+
+If you get a prompt to install Apple's Command Line tools, click install and then re-run the bootstrap command.
+
+
 Allister Banks put together this video on setting up the tool [[http://vimeo.com/45723158]]
 
 h3. My makefile looks ok, but I get an error about a missing separator
