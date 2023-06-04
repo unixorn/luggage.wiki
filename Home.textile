@@ -5,7 +5,8 @@ Packagemaker.app makes it nearly impossible to have someone review the changes y
 h1. What the Luggage provides
 
 Easy repackaging of GUI apps that don't come with Apple pkg installers, custom scripts and configuration files, payload-less packages that do settings changes on target machines in their postflight/postupdate scripts. These packages are easily used in InstaDMG to create master disk images for deployment, or system management systems like puppet to distribute new software to managed Macintoshes.
-How it works
+
+h1. How it works
 
 You create a Makefile describing where you want each file in the package to end up on the target machines. luggage.make includes rules that will generate a package root with appropriate permissions, copy the files into place, create a package version-stamped with the date, then wrap the package in a disk image file.
 So how do I use it?
